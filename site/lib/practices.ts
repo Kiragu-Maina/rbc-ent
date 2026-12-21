@@ -1,35 +1,39 @@
 export type PracticeDetail = {headline:string;introduction:string;overview:string;families:{title:string;description:string;services:string[]}[];solutions:string[];ai:string[];technologies:string[];delivery:string[];support:string;cta:string};
 export const practiceDetails:Record<string,PracticeDetail> = {
   "software-engineering": {
-    "headline": "The systems that run your enterprise.",
-    "introduction": "From enterprise applications to custom business platforms, RBC helps organisations implement, connect and modernise the systems that support their operations.",
+    "headline": "Business Applications",
+    "introduction": "Enterprise applications, systems integration and business process automation.",
     "overview": "Disconnected applications, manual handoffs and ageing platforms make business change harder. This practice connects operational processes with the systems and information they depend on.",
     "families": [
       {
-        "title": "Core business platforms",
-        "description": "Connect finance, customer relationships, people and supply chains through applications configured around business processes.",
+        "title": "Enterprise applications",
+        "description": "Implement and modernise systems for finance, customers, people and operational processes.",
         "services": [
           "ERP and financial management systems",
           "CRM and customer experience platforms",
           "HRMS and human capital management",
-          "Procurement and supply chain systems"
-        ]
-      },
-      {
-        "title": "Digital business applications",
-        "description": "Build and modernise customer-facing channels and internal applications, with migration planned around business continuity.",
-        "services": [
+          "Procurement and supply chain systems",
           "E-commerce and digital business platforms",
           "Enterprise applications and custom software",
           "Application modernisation and migration"
         ]
       },
       {
-        "title": "Integration and information",
-        "description": "Connect applications and documents through defined interfaces, ownership and access controls.",
+        "title": "Systems integration",
+        "description": "Connect applications and information across the organisation.",
         "services": [
           "API integration and middleware",
           "Enterprise content and document management"
+        ]
+      },
+      {
+        "title": "Business process automation",
+        "description": "Digitise repetitive tasks and connect workflows to existing systems.",
+        "services": [
+          "Digital forms and approvals",
+          "Workflow automation",
+          "Robotic process automation",
+          "Intelligent document processing"
         ]
       }
     ],
@@ -62,35 +66,47 @@ export const practiceDetails:Record<string,PracticeDetail> = {
     "cta": "Discuss your enterprise systems"
   },
   "data-ai-automation": {
-    "headline": "Intelligence engineered into every decision.",
-    "introduction": "RBC connects enterprise data, analytics and AI to help organisations turn information into actionable intelligence and build smarter applications and workflows.",
+    "headline": "Data & AI",
+    "introduction": "Data lifecycle management, business intelligence, advanced analytics and AI solutions.",
     "overview": "Fragmented data and manual reporting limit the usefulness of analytics and AI. This practice addresses data quality, access, evaluation and the connection between insight and action.",
     "families": [
       {
-        "title": "Data foundations",
-        "description": "Organise information from enterprise sources into governed platforms that support reliable analysis.",
+        "title": "Data lifecycle management",
+        "description": "Collect, integrate, store, govern and maintain enterprise data throughout its lifecycle.",
         "services": [
-          "Data engineering, pipelines and integration",
+          "Data engineering, ingestion and integration",
           "Enterprise data platforms and lakehouses",
-          "Data governance and responsible AI"
+          "Data quality, governance and access",
+          "Data retention and archival"
         ]
       },
       {
-        "title": "Analytics and enterprise intelligence",
-        "description": "Connect reporting and predictive models to the decisions and applications they are intended to support.",
+        "title": "Business intelligence",
+        "description": "Make trusted enterprise information available to decision-makers.",
         "services": [
-          "Business intelligence and analytics",
-          "Machine learning and predictive analytics",
-          "AI engineering and enterprise AI applications"
+          "Business reporting and dashboards",
+          "Self-service analytics",
+          "Semantic models and performance indicators"
         ]
       },
       {
-        "title": "Intelligent applications and operations",
-        "description": "Design assistants and document workflows with evaluation, monitoring and human review appropriate to their use.",
+        "title": "Advanced analytics",
+        "description": "Use quantitative models to support planning and decisions.",
         "services": [
+          "Predictive analytics and forecasting",
+          "Risk and recommendation analytics",
+          "Statistical modelling and machine learning"
+        ]
+      },
+      {
+        "title": "AI solutions",
+        "description": "Build AI applications for defined business tasks with appropriate evaluation and human oversight.",
+        "services": [
+          "Generative AI and enterprise AI applications",
           "AI agents and intelligent assistants",
           "Intelligent document processing",
-          "MLOps, model evaluation and monitoring"
+          "MLOps, model evaluation and monitoring",
+          "Responsible AI and AI governance"
         ]
       }
     ],
@@ -103,7 +119,7 @@ export const practiceDetails:Record<string,PracticeDetail> = {
     "ai": [
       "AI agents can assist with defined tasks using authorised enterprise data.",
       "Predictive analytics can inform planning, subject to model evaluation.",
-      "Intelligence capabilities support applications, infrastructure operations, security analysis and advisory decisions across the other four practices."
+      "Intelligence capabilities support applications, infrastructure operations, security analysis and advisory decisions across the other practices."
     ],
     "technologies": [
       "Microsoft Fabric",
@@ -123,79 +139,154 @@ export const practiceDetails:Record<string,PracticeDetail> = {
     "support": "Monitoring and ongoing optimisation; AI agents, intelligent document processing and workflow automation.",
     "cta": "Discuss your data and AI priorities"
   },
-  "cloud-infrastructure": {
-    "headline": "The infrastructure behind everything.",
-    "introduction": "RBC helps organisations design, deploy and modernise the physical and digital infrastructure that supports enterprise applications, connected workplaces and intelligent workloads.",
-    "overview": "Capacity constraints, disconnected environments and manual operations can hinder enterprise systems. This practice addresses workload placement, connectivity, deployment and recovery requirements.",
+  "networking-infrastructure": {
+    "headline": "Networking & Infrastructure",
+    "introduction": "Enterprise networking, computing, storage and data centre infrastructure.",
+    "overview": "Design and deploy the physical technology that connects people, sites and enterprise systems, from network connectivity to compute and storage.",
     "families": [
       {
-        "title": "Enterprise infrastructure and workplace",
-        "description": "Plan physical capacity, connectivity and endpoints around workloads and the people using them.",
+        "title": "Enterprise networking",
+        "description": "Design and deploy reliable connectivity across offices, sites and data centres.",
+        "services": [
+          "LAN/WAN, wireless and connectivity",
+          "Network architecture and deployment",
+          "Network monitoring and optimisation"
+        ]
+      },
+      {
+        "title": "Computing and storage",
+        "description": "Match compute and storage capacity to enterprise workloads.",
         "services": [
           "Enterprise servers, storage and compute",
-          "Networking, LAN/WAN, wireless and connectivity",
-          "Data-centre infrastructure and modernisation",
-          "Digital workplace and endpoint solutions",
+          "AI-ready infrastructure",
           "Hardware procurement and deployment"
         ]
       },
       {
-        "title": "Cloud and platform engineering",
-        "description": "Design workload environments and delivery pipelines for migration and repeatable deployment.",
+        "title": "Data centre infrastructure",
+        "description": "Modernise on-premises infrastructure with capacity and recovery requirements in mind.",
         "services": [
-          "Cloud architecture and migration",
-          "Hybrid and multi-cloud environments",
-          "Virtualisation and container platforms",
-          "DevOps, CI/CD and platform engineering"
+          "Data centre infrastructure and modernisation",
+          "Infrastructure monitoring and optimisation",
+          "Backup and infrastructure recovery"
         ]
       },
       {
-        "title": "Operations and recovery",
-        "description": "Define operational visibility and recovery requirements alongside infrastructure design.",
+        "title": "Digital workplace",
+        "description": "Deploy endpoint and workplace solutions for staff and their applications.",
         "services": [
-          "Infrastructure monitoring and optimisation",
-          "Backup and infrastructure recovery"
+          "Digital workplace and endpoint solutions",
+          "Workplace connectivity",
+          "Endpoint hardware deployment"
         ]
       }
     ],
     "solutions": [
-      "Server, storage and networking deployments",
-      "Cloud migration and hybrid environments",
-      "Digital workplace solutions",
-      "Container platforms and delivery pipelines"
+      "Enterprise network deployments",
+      "Server and storage environments",
+      "Data centre modernisation",
+      "Digital workplace solutions"
     ],
     "ai": [
-      "AI-ready infrastructure can provide capacity for intelligent workloads.",
+      "AI-ready compute and storage can support intelligent workloads.",
+      "Infrastructure monitoring can help identify maintenance and capacity issues."
+    ],
+    "technologies": [
+      "Cisco",
+      "HPE",
+      "Dell Technologies",
+      "Lenovo",
+      "NVIDIA"
+    ],
+    "delivery": [
+      "Assess sites, workloads, capacity and operating requirements.",
+      "Design network, compute, storage and recovery arrangements.",
+      "Deploy networking, servers, storage and workplace equipment.",
+      "Integrate connectivity, monitoring and existing systems.",
+      "Plan infrastructure support, maintenance and optimisation."
+    ],
+    "support": "Infrastructure monitoring, maintenance and ongoing optimisation; automated configuration and provisioning.",
+    "cta": "Discuss your networking and infrastructure requirements"
+  },
+  "cloud-infrastructure": {
+    "headline": "Cloud & Platforms",
+    "introduction": "Cloud infrastructure, migration, application modernisation and platform management.",
+    "overview": "Design, migrate and operate the cloud and platform environments that host enterprise applications and intelligent workloads.",
+    "families": [
+      {
+        "title": "Cloud infrastructure",
+        "description": "Design workload environments for availability, security and cost requirements.",
+        "services": [
+          "Public, private, hybrid and multi-cloud environments",
+          "Cloud architecture and workload placement",
+          "Virtualisation and container platforms"
+        ]
+      },
+      {
+        "title": "Cloud migration",
+        "description": "Plan and execute workload migration according to operational needs.",
+        "services": [
+          "Migration assessment and planning",
+          "Workload and data migration",
+          "Hybrid-cloud integration"
+        ]
+      },
+      {
+        "title": "Application modernisation",
+        "description": "Modernise how applications are deployed and operated.",
+        "services": [
+          "Cloud-native application environments",
+          "DevOps and CI/CD engineering",
+          "Containerisation and orchestration"
+        ]
+      },
+      {
+        "title": "Platform management",
+        "description": "Define operational visibility, reliability and recovery requirements.",
+        "services": [
+          "Platform engineering and automated provisioning",
+          "Cloud monitoring and optimisation",
+          "Backup and cloud recovery"
+        ]
+      }
+    ],
+    "solutions": [
+      "Cloud migration and hybrid environments",
+      "Private cloud and virtualisation",
+      "Container platforms and delivery pipelines",
+      "Cloud operations and optimisation"
+    ],
+    "ai": [
+      "Cloud platforms can provide scalable capacity for AI workloads.",
       "AI workload deployment requires appropriate compute, data access and operational controls.",
-      "Intelligent monitoring and automated infrastructure operations can support maintenance and exception handling."
+      "Intelligent monitoring can support cloud maintenance and exception handling."
     ],
     "technologies": [
       "Microsoft Azure",
       "AWS",
       "Google Cloud",
-      "Cisco",
       "Docker",
       "Kubernetes",
       "NVIDIA"
     ],
     "delivery": [
-      "Assess workloads, infrastructure capacity and operating requirements.",
-      "Architect connectivity, environments and recovery arrangements.",
-      "Deploy infrastructure and configure platforms.",
+      "Assess application workloads and operating requirements.",
+      "Design cloud environments, migration and recovery arrangements.",
+      "Deploy cloud platforms and configure delivery pipelines.",
       "Migrate workloads and integrate identity, networking and monitoring.",
-      "Plan cloud operations, infrastructure support and optimisation."
+      "Plan platform operations, monitoring and optimisation."
     ],
-    "support": "Cloud operations, infrastructure support, monitoring and ongoing optimisation; automated provisioning and systems orchestration.",
-    "cta": "Discuss your infrastructure priorities"
+    "support": "Cloud operations, monitoring and ongoing optimisation; automated provisioning and systems orchestration.",
+    "cta": "Discuss your cloud and platform requirements"
   },
   "cybersecurity-resilience": {
-    "headline": "Security engineered into every layer.",
-    "introduction": "RBC helps organisations strengthen the security and resilience of their technology environments through integrated protection, governance and continuity-focused solutions.",
+    "headline": "Cybersecurity",
+    "introduction": "Security assessment, cyber defence, threat management and cyber resilience.",
     "overview": "Security gaps across identities, endpoints and infrastructure can expose business operations. This practice brings protection, risk assessment and recovery planning into the same technology architecture.",
     "families": [
       {
-        "title": "Security architecture and assurance",
-        "description": "Identify risks and control gaps to guide security design, assessment scope and governance priorities.",
+        "title": "Security assessment",
+        "description": "Identify risks and control gaps through security review and testing.",
         "services": [
           "Cybersecurity architecture and assessments",
           "Vulnerability assessment and security testing",
@@ -203,8 +294,8 @@ export const practiceDetails:Record<string,PracticeDetail> = {
         ]
       },
       {
-        "title": "Protection across the enterprise",
-        "description": "Align access and protection controls across users, networks, applications and information.",
+        "title": "Cyber defence",
+        "description": "Align protection controls across users, networks, applications and information.",
         "services": [
           "Network and perimeter security",
           "Identity and access management",
@@ -214,11 +305,20 @@ export const practiceDetails:Record<string,PracticeDetail> = {
         ]
       },
       {
-        "title": "Monitoring and continuity",
-        "description": "Define monitoring and response solutions alongside backup and recovery plans; operating coverage is agreed for each engagement.",
+        "title": "Threat management",
+        "description": "Define monitoring and response solutions; operating coverage is agreed for each engagement.",
         "services": [
-          "Security monitoring and incident response solutions",
-          "Backup, disaster recovery and business continuity"
+          "Security monitoring and threat detection",
+          "Incident response solutions",
+          "Security workflow automation"
+        ]
+      },
+      {
+        "title": "Cyber resilience",
+        "description": "Plan and test recovery arrangements to reduce the impact of disruption.",
+        "services": [
+          "Backup and disaster recovery",
+          "Business continuity"
         ]
       }
     ],
@@ -250,23 +350,27 @@ export const practiceDetails:Record<string,PracticeDetail> = {
     "cta": "Discuss your security and resilience priorities"
   },
   "technology-advisory": {
-    "headline": "Technology strategy built for execution.",
-    "introduction": "RBC helps organisations make informed technology decisions, develop practical transformation strategies and design enterprise architectures grounded in implementation realities.",
-    "overview": "Competing priorities and technology choices can leave organisations without a practical path forward. This practice connects business requirements, architecture and investment decisions with implementation planning.",
+    "headline": "IT Advisory & Support",
+    "introduction": "Technology consulting, IT procurement, managed services and technical support.",
+    "overview": "Help organisations evaluate technology options, plan delivery, procure solutions and define the ongoing support they need.",
     "families": [
       {
-        "title": "Strategy and transformation",
-        "description": "Translate business priorities and the current technology landscape into an actionable roadmap.",
+        "title": "Technology consulting",
+        "description": "Translate business priorities and technology requirements into practical plans.",
         "services": [
           "IT and enterprise technology strategy",
           "Enterprise architecture",
           "Digital transformation planning",
-          "Technology assessments and roadmaps"
+          "Technology assessments and roadmaps",
+          "AI readiness and transformation strategy",
+          "Data strategy and governance",
+          "Cybersecurity maturity and resilience planning",
+          "IT governance and project delivery advisory"
         ]
       },
       {
-        "title": "Technology selection and investment",
-        "description": "Compare options against requirements, integration needs, operating costs and delivery constraints.",
+        "title": "IT procurement",
+        "description": "Evaluate and select technology against business needs and operating costs.",
         "services": [
           "ERP and enterprise software selection",
           "Cloud and infrastructure strategy",
@@ -275,21 +379,29 @@ export const practiceDetails:Record<string,PracticeDetail> = {
         ]
       },
       {
-        "title": "Governance and intelligent enterprise readiness",
-        "description": "Define decision frameworks and delivery priorities for data, AI, security and technology change.",
+        "title": "Managed services",
+        "description": "Coordinate agreed ongoing operation and optimisation across RBC practices.",
         "services": [
-          "AI readiness and transformation strategy",
-          "Data strategy and governance",
-          "Cybersecurity maturity and resilience planning",
-          "IT governance and project delivery advisory"
+          "Technology operations and monitoring",
+          "Maintenance and service improvement planning",
+          "Service-level and support arrangements"
+        ]
+      },
+      {
+        "title": "Technical support",
+        "description": "Provide technical assistance and coordinate escalation within the agreed scope.",
+        "services": [
+          "Application and infrastructure support",
+          "Troubleshooting and incident coordination",
+          "Technical handover and documentation"
         ]
       }
     ],
     "solutions": [
       "Enterprise technology assessments and roadmaps",
-      "ERP and enterprise software selection briefs",
-      "Cloud and infrastructure strategies",
-      "AI readiness and governance plans"
+      "Technology selection and procurement",
+      "Managed service arrangements",
+      "Technical support and maintenance"
     ],
     "ai": [
       "AI adoption roadmaps can sequence use cases against readiness and business priorities.",
@@ -312,7 +424,7 @@ export const practiceDetails:Record<string,PracticeDetail> = {
       "Align delivery workstreams and integration dependencies.",
       "Define governance, support responsibilities and roadmap reviews."
     ],
-    "support": "Support and operating-model planning across practices; automation assessments covering RPA, AI agents and workflow orchestration.",
-    "cta": "Discuss your technology strategy"
+    "support": "Managed services and technical support are delivered across practices within the agreed service scope.",
+    "cta": "Discuss your IT advisory and support requirements"
   }
 };

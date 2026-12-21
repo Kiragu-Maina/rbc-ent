@@ -47,29 +47,47 @@ export const portfolios:Record<string,{bespoke:string[];disciplines:string[];con
       "Build evaluated assistants, models and decision-support applications."
     ]
   },
-  "cloud-infrastructure": {
+  "networking-infrastructure": {
     "bespoke": [
       "Enterprise networking",
-      "Server/storage environments",
-      "Hybrid cloud",
-      "Private cloud",
+      "Server and storage environments",
       "AI-ready infrastructure",
-      "Data-centre solutions",
-      "Platform engineering",
+      "Data centre solutions",
       "Digital workplace",
-      "Infrastructure automation",
-      "Disaster recovery"
+      "Infrastructure monitoring and recovery"
     ],
     "disciplines": [
       "Infrastructure architects",
       "Network engineers",
-      "Cloud and platform engineers"
+      "Systems engineers"
     ],
-    "context": "Compute, networking, cloud and open infrastructure tools can support workload deployment, connectivity and recovery. Architecture aligns capacity and operating requirements across environments.",
+    "context": "Physical infrastructure and enterprise networking support reliable connectivity and workload capacity.",
     "models": [
-      "Deploy compute, networking and cloud platforms.",
-      "Connect infrastructure, identity, monitoring and workloads.",
-      "Design tailored environments and infrastructure automation."
+      "Deploy networking, compute and storage infrastructure.",
+      "Connect infrastructure, monitoring and existing systems.",
+      "Design tailored network and on-premises environments."
+    ]
+  },
+  "cloud-infrastructure": {
+    "bespoke": [
+      "Hybrid cloud",
+      "Private cloud",
+      "Cloud migration",
+      "Container platforms",
+      "Platform engineering",
+      "Infrastructure automation",
+      "Cloud disaster recovery"
+    ],
+    "disciplines": [
+      "Cloud architects",
+      "DevOps engineers",
+      "Platform engineers"
+    ],
+    "context": "Cloud and platform engineering support workload migration, deployment, operation and recovery.",
+    "models": [
+      "Deploy and configure cloud platforms.",
+      "Integrate cloud workloads, identity and monitoring.",
+      "Design tailored platform environments and automation."
     ]
   },
   "cybersecurity-resilience": {
@@ -104,12 +122,14 @@ export const portfolios:Record<string,{bespoke:string[];disciplines:string[];con
       "Cloud strategies",
       "AI readiness assessments",
       "Governance frameworks",
-      "Technology procurement plans"
+      "Technology procurement plans",
+      "IT support and managed service plans"
     ],
     "disciplines": [
       "Enterprise architects",
       "Business analysts",
-      "Technology procurement advisers"
+      "Technology procurement advisers",
+      "Technical support specialists"
     ],
     "context": "Technology-neutral architecture, transformation and procurement advisory. These frameworks support modelling, governance and decision-making.",
     "models": [
