@@ -42,7 +42,7 @@ The Contact page is rendered dynamically so runtime delivery configuration is re
 
 ## Pages and content
 
-The application includes Home, Expertise, four service-detail pages, About, Work, Contact, Privacy, a case-study template, sitemap, robots and a 404 page.
+The application includes Home, Expertise, six practice-detail pages, About, Work, Contact, Privacy, a case-study template, sitemap, robots and a 404 page.
 
 Business data is centralised in `site/lib/content.ts`. Update services, technologies, process steps, industries and company details there. Editorial homepage copy lives in `site/app/page.tsx`; company narrative in `site/app/about/page.tsx`; privacy text in `site/app/privacy/page.tsx`. Design tokens and responsive styling are in `site/app/globals.css`.
 

@@ -978,7 +978,7 @@ export const technologies:Technology[] = [
     "name": "Cisco",
     "category": "commercial",
     "practices": [
-      "cloud-infrastructure"
+      "networking-infrastructure"
     ],
     "website": "https://www.cisco.com/",
     "logoSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/cisco.svg",
@@ -1004,7 +1004,7 @@ export const technologies:Technology[] = [
     "name": "HPE",
     "category": "commercial",
     "practices": [
-      "cloud-infrastructure"
+      "networking-infrastructure"
     ],
     "website": "https://www.hpe.com/",
     "logoSource": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/hpe.svg",
@@ -1025,7 +1025,7 @@ export const technologies:Technology[] = [
     "name": "Dell Technologies",
     "category": "commercial",
     "practices": [
-      "cloud-infrastructure"
+      "networking-infrastructure"
     ],
     "website": "https://www.dell.com/",
     "logoSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/dell.svg",
@@ -1051,7 +1051,7 @@ export const technologies:Technology[] = [
     "name": "Lenovo",
     "category": "commercial",
     "practices": [
-      "cloud-infrastructure"
+      "networking-infrastructure"
     ],
     "website": "https://www.lenovo.com/",
     "logoSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/lenovo.svg",
@@ -1077,7 +1077,8 @@ export const technologies:Technology[] = [
     "name": "VMware/Broadcom",
     "category": "commercial",
     "practices": [
-      "cloud-infrastructure"
+      "cloud-infrastructure",
+      "networking-infrastructure"
     ],
     "website": "https://www.vmware.com/",
     "logoSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/vmware.svg",
@@ -1103,7 +1104,8 @@ export const technologies:Technology[] = [
     "name": "Nutanix",
     "category": "commercial",
     "practices": [
-      "cloud-infrastructure"
+      "cloud-infrastructure",
+      "networking-infrastructure"
     ],
     "website": "https://www.nutanix.com/",
     "logoSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/nutanix.svg",
@@ -1129,7 +1131,8 @@ export const technologies:Technology[] = [
     "name": "NVIDIA",
     "category": "commercial",
     "practices": [
-      "cloud-infrastructure"
+      "cloud-infrastructure",
+      "networking-infrastructure"
     ],
     "website": "https://www.nvidia.com/",
     "logoSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/nvidia.svg",
@@ -1155,7 +1158,8 @@ export const technologies:Technology[] = [
     "name": "Linux",
     "category": "open-source",
     "practices": [
-      "cloud-infrastructure"
+      "cloud-infrastructure",
+      "networking-infrastructure"
     ],
     "website": "https://www.kernel.org/",
     "logoSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/linux.svg",
@@ -1181,7 +1185,8 @@ export const technologies:Technology[] = [
     "name": "Proxmox VE",
     "category": "open-source",
     "practices": [
-      "cloud-infrastructure"
+      "cloud-infrastructure",
+      "networking-infrastructure"
     ],
     "website": "https://www.proxmox.com/en/products/proxmox-virtual-environment/overview",
     "logoSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/proxmox.svg",
@@ -1311,7 +1316,8 @@ export const technologies:Technology[] = [
     "name": "Ansible",
     "category": "open-source",
     "practices": [
-      "cloud-infrastructure"
+      "cloud-infrastructure",
+      "networking-infrastructure"
     ],
     "website": "https://www.ansible.com/",
     "logoSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/ansible.svg",
@@ -1337,7 +1343,8 @@ export const technologies:Technology[] = [
     "name": "Prometheus",
     "category": "open-source",
     "practices": [
-      "cloud-infrastructure"
+      "cloud-infrastructure",
+      "networking-infrastructure"
     ],
     "website": "https://prometheus.io/",
     "logoSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/prometheus.svg",
@@ -1363,7 +1370,8 @@ export const technologies:Technology[] = [
     "name": "Grafana",
     "category": "open-source",
     "practices": [
-      "cloud-infrastructure"
+      "cloud-infrastructure",
+      "networking-infrastructure"
     ],
     "website": "https://grafana.com/oss/grafana/",
     "logoSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/grafana.svg",
@@ -1389,7 +1397,8 @@ export const technologies:Technology[] = [
     "name": "OpenTelemetry",
     "category": "open-source",
     "practices": [
-      "cloud-infrastructure"
+      "cloud-infrastructure",
+      "networking-infrastructure"
     ],
     "website": "https://opentelemetry.io/",
     "logoSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/opentelemetry.svg",
@@ -1415,7 +1424,7 @@ export const technologies:Technology[] = [
     "name": "Ceph",
     "category": "open-source",
     "practices": [
-      "cloud-infrastructure"
+      "networking-infrastructure"
     ],
     "website": "https://ceph.io/",
     "logoSource": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/ceph.svg",
